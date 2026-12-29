@@ -13,7 +13,7 @@ I configured custom agent prompts inside .opencode/agents to turn OpenCode (usin
   for product options. Use by the shopping-advisor representative.
 * **experienced shopper**. Reviews the actual offers/listings for shortlisted products,
   exposing retail traps (used, refurbished, demo/post-exhibition units, wrong variants, hidden costs,
-  shady sellers) and verifying condition, exact variant, total price, and terms. Use by the
+  shady sellers) and verifying condition, exact variant, total price, and terms. Used by the
   shopping-advisor representative.
 
 Usage
@@ -22,10 +22,10 @@ Usage
 ```bash
 git clone https://github.com/PawelJaworski/shopping-advisor.git
 ```
-3. Run opencode with internet search possibility
+2. Run opencode with internet search possibility
 ```bash
 cd shopping-advisor
 OPENCODE_ENABLE_EXA=true opencode
 ```
-5. Switch to the custom agent(s) and start asking for recommendations, eg.
-> Find the best lego set for smart 11yr old boy. PL shops only. Up to 200PLN
+3. Switch to the custom agent(s) and start asking for recommendations, e.g.
+> Find the best lego set for smart 11 year old boy. PL shops only. Up to 200PLN
